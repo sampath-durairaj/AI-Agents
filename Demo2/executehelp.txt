@@ -1,0 +1,54 @@
+/app/projects/ai-agent/Demo2/main.py
+Real world scenarios Demo 
+─────────────────────────────────────  Math Scenario ──────────────────────────────────────
+ Enter a math expression, 'quit' to exit 25 * 90
+ Result : Error 
+ Enter a math expression, 'quit' to exit 25     
+ Result : The result of 25 is 25 
+ Enter a math expression, 'quit' to exit 3 +5
+ Result : The result of 3 +5 is 8 
+ Enter a math expression, 'quit' to exit exit
+────────────────────────────────────  Summary scenario ────────────────────────────────────
+ Enter a text you want summarized. Submit a blank line to finish 
+Rayleigh scattering into the terminal
+
+ Summary: - The text refers to Rayleigh scattering occurring at the terminal.
+- It implies interaction of light with small particles or molecules at the terminal.
+- This scattering causes light to deviate from a straight path at the terminal location. 
+───────────────────────────────────  Planning Scenario ────────────────────────────────────
+ Enter your goal Lanch a lighweighted internal knowledge bot
+ Enter constraints (optional) One week, use slack, mnimal cost
+ Generated plan : 
+**Actionable Plan to Launch a Lightweight Internal Knowledge Bot in Slack (1 Week, Minimal 
+Cost)**
+
+1. **Identify** key knowledge domains and common queries  
+   *Outcome:* Clear scope and prioritized content for the bot’s knowledge base.
+
+2. **Select** a lightweight chatbot framework or API compatible with Slack (e.g., Slack 
+Workflow Builder, Dialogflow, or open-source tools)  
+   *Outcome:* Chosen cost-effective, easy-to-integrate platform ready for rapid deployment.
+
+3. **Collect** and format essential knowledge into concise FAQs or structured Q&A pairs  
+   *Outcome:* Well-organized, easily digestible content for the bot responses.
+
+4. **Develop** the chatbot integration in Slack using the chosen tool, linking it to the 
+knowledge base  
+   *Outcome:* Functional bot prototype capable of answering predefined questions within 
+Slack.
+
+5. **Test** the bot internally with a small user group to gather feedback and identify gaps
+   *Outcome:* Validated bot performance and usability, with actionable improvements.
+
+6. **Deploy** the bot company-wide with clear instructions on usage and feedback channels  
+   *Outcome:* Wide adoption and continuous improvement driven by user input.
+
+7. **Monitor** bot interactions and adjust content or functionality as needed  
+   *Outcome:* Enhanced accuracy and relevance of the knowledge bot over time.
+
+**Risks & Mitigations:**  
+Risk of incomplete or outdated knowledge causing incorrect answers - mitigate by confirming
+domain experts review content and establish a rapid update process. Risk of low user 
+adoption - mitigate by promoting the bot’s benefits and simplifying access in Slack.
+
+All scenario completed
